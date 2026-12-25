@@ -1,0 +1,17 @@
+{
+  "title": "Muse Agentic Orchestra",
+  "description": "An open-source framework for coordinating AI agents with task routing, structured contracts and handoffs, quality gates, registries, and evidence-based delivery checks.",
+  "tags": [
+    "TypeScript",
+    "AI Agents",
+    "Open Source",
+    "Automation"
+  ],
+  "liveUrl": null,
+  "githubUrl": "https://github.com/KanekiCraynet/muse-agentic-orchestra",
+  "featured": true,
+  "coverImageUrl": null,
+  "coverColor": "violet",
+  "sortOrder": 2,
+  "status": "published"
+}

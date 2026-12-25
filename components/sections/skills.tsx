@@ -12,9 +12,9 @@ export function SkillsSection({ categories }: SkillsSectionProps) {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <FadeIn className="lg:col-span-4">
             <SectionHeader
-              label="Keahlian"
-              title="Stack yang dipakai untuk build, maintain, dan scale web project"
-              description="Mencakup frontend, backend, database, tools deployment, serta operasional IT support."
+              label="Skills"
+              title="A focused stack for web, Android, and delivery"
+              description="Laravel, TypeScript, and Kotlin at the core, supported by databases, APIs, CI, testing, and production operations."
             />
           </FadeIn>
 

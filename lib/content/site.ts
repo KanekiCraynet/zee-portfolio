@@ -2,24 +2,24 @@ import type { SiteConfig } from "./types";
 
 const SITE_CONFIG: SiteConfig = {
   name: "Dzakri Phalosa Nugroho",
-  role: "Web Developer Pekalongan | Laravel, WordPress & IT Support",
-  bio: "Web Developer Pekalongan yang membangun website Laravel, WordPress, CodeIgniter, dashboard admin, dan mendukung operasional IT.",
+  role: "Full-Stack Developer | Laravel · TypeScript · Kotlin Android",
+  bio: "I build production web and Android products with Laravel, TypeScript, and Kotlin, and I am available for remote clients and roles worldwide.",
   longBio:
-    "Saya mahasiswa S1 Informatika tingkat akhir di Universitas Muhammadiyah Kendal Batang dan Web Developer berbasis Pekalongan, Jawa Tengah. Saya berpengalaman membangun website company profile berbasis Laravel, mengelola platform WordPress, membuat kebutuhan dashboard/admin, serta menangani struktur database, konten, integrasi API, dan troubleshooting operasional IT. Saya terbiasa bekerja rapi, mendokumentasikan pekerjaan, dan menyelesaikan tugas sampai bisa digunakan.",
+    "I am an Informatics graduate of Universitas Muhammadiyah Kendal Batang, graduating on 10 September 2026. I build web and Android products end to end, from database and API design to deployment, automated testing, and release verification. My current work includes Literate, an Android reading app with on-device translation, and Muse Agentic Orchestra, an open-source framework for coordinating AI agents. I also contribute to open source, including merged pull requests to honox and PapaParse.",
   email: "osanugroho03@gmail.com",
-  location: "Pekalongan Timur, Jawa Tengah",
-  availability: "Open to opportunities",
-  languages: "Indonesia (Asli), Inggris (Kerja Profesional)",
+  location: "Pekalongan, Central Java, Indonesia · Remote worldwide",
+  availability: "Open to remote work worldwide",
+  languages: "Indonesian (Native), English (Professional working)",
   avatarUrl: "/avatar.png",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: null,
   githubUrl: "https://github.com/KanekiCraynet",
   linkedinUrl: "https://www.linkedin.com/in/phalosa-nugroho/",
   instagramUrl: "https://www.instagram.com/its.zeein/",
-  statsProjects: "3+",
-  statsYears: "2+",
-  statsSkills: "18+",
-  tagline: "Full-stack dev, production-ready",
-  profileLabel: "Available for work",
+  statsProjects: "5+",
+  statsYears: "2",
+  statsSkills: "3",
+  tagline: "Laravel, TypeScript, and Kotlin Android products built for production.",
+  profileLabel: "Open to remote work worldwide",
 };
 
 export async function getSiteConfig(): Promise<SiteConfig> {

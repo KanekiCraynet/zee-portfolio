@@ -21,22 +21,22 @@ export async function Footer() {
               {config.name}
             </Link>
             <p className="max-w-sm text-sm leading-7 text-muted-foreground">
-              Web Developer & IT Support berbasis Pekalongan. Fokus pada website profesional, dashboard admin, WordPress, dan maintenance operasional.
+              Full-stack developer based in Indonesia, available for remote clients and roles worldwide. Laravel, TypeScript, and Kotlin Android.
             </p>
           </div>
 
           <div className="space-y-4">
             <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-              Navigasi
+              Navigation
             </h3>
             <ul className="grid gap-2 text-sm text-muted-foreground">
               {[
-                { href: "#about", label: "Tentang" },
-                { href: "#projects", label: "Portofolio" },
-                { href: "#skills", label: "Keahlian" },
-                { href: "#experience", label: "Pengalaman" },
+                { href: "#about", label: "About" },
+                { href: "#projects", label: "Work" },
+                { href: "#skills", label: "Skills" },
+                { href: "#experience", label: "Experience" },
                 { href: "/blog", label: "Blog" },
-                { href: "#contact", label: "Kontak" },
+                { href: "#contact", label: "Contact" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="transition-colors hover:text-foreground">
@@ -76,7 +76,7 @@ export async function Footer() {
           <div className="flex items-center gap-3">
             <p>Built with Next.js · Deployed on Cloudflare</p>
             <Link href="#top" className="rounded-full border border-border px-3 py-1.5 text-xs font-medium transition-colors hover:border-accent hover:text-accent">
-              Kembali ke atas
+              Back to top
             </Link>
           </div>
         </div>

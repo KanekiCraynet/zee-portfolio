@@ -3,42 +3,42 @@ import { SectionHeader } from "@/components/ui/section-header";
 
 const strengths = [
   {
-    title: "Membangun fitur sampai bisa dipakai",
+    title: "End-to-end product delivery",
     description:
-      "Saya tidak hanya membuat tampilan. Di proyek Laravel, saya ikut menyusun database, autentikasi, role user, dashboard, media, dan alur kerja sampai websitenya siap digunakan.",
+      "I work across database design, APIs, frontend, Android, deployment, and release verification, so features arrive as usable products rather than isolated screens.",
   },
   {
-    title: "Paham kebutuhan teknis dan operasional",
+    title: "Evidence before claims",
     description:
-      "Pengalaman di administrasi dan IT support membuat saya terbiasa melihat masalah dari sisi pengguna: data harus rapi, proses harus jelas, dan dokumentasi harus mudah diikuti.",
+      "Automated tests, CI, external code review, and live checks are part of my workflow. Public repositories and merged upstream pull requests back up the work shown here.",
   },
   {
-    title: "Terbiasa mengelola website aktif",
+    title: "Web and Android in one stack",
     description:
-      "Saya pernah mengelola platform berbasis WordPress dengan konten rutin, upload gambar, struktur kategori, dan maintenance dasar. Jadi saya memahami website setelah live, bukan hanya saat dibuat.",
+      "Laravel and TypeScript cover web products, while Kotlin and Jetpack Compose cover Android. That makes cross-platform product work easier to coordinate and maintain.",
   },
   {
-    title: "Siap untuk tim kecil maupun posisi junior",
+    title: "Ready for remote collaboration",
     description:
-      "Saya cocok untuk peran Web Developer junior, PHP/Laravel Developer junior, WordPress Developer, atau IT Support yang membutuhkan orang teknis yang teliti dan mau belajar cepat.",
+      "I am targeting international clients and remote roles, with clear written updates, documented decisions, and English professional working proficiency.",
   },
 ];
 
 const portfolioNotes = [
   {
-    question: "Apa yang bisa dinilai rekruter dari portofolio ini?",
+    question: "What can clients evaluate here?",
     answer:
-      "Rekruter bisa melihat stack yang saya kuasai, jenis proyek yang pernah saya kerjakan, cara saya menjelaskan pengalaman, dan area kerja yang paling relevan untuk posisi junior developer atau IT support.",
+      "Public products, merged open-source contributions, the technologies used in each project, and the delivery discipline behind releases.",
   },
   {
-    question: "Kenapa proyeknya relevan untuk perusahaan?",
+    question: "Which roles fit best?",
     answer:
-      "Proyek yang ditampilkan dekat dengan kebutuhan nyata: company profile, dashboard admin, pengelolaan konten, integrasi API, database, dan support operasional. Ini bukan sekadar latihan UI.",
+      "Full-stack, Laravel, TypeScript, and Kotlin Android roles, plus freelance product builds that need backend, frontend, and deployment handled together.",
   },
   {
-    question: "Apa efek section ini untuk pengunjung?",
+    question: "Where is Dzakri based?",
     answer:
-      "Pengunjung tidak perlu menebak saya bisa membantu di bagian apa. HRD bisa cepat menilai kecocokan, sedangkan calon klien atau kolaborator bisa memahami jenis masalah yang pernah saya tangani.",
+      "Pekalongan, Central Java, Indonesia, working remotely with clients and teams worldwide.",
   },
 ];
 
@@ -48,9 +48,9 @@ export function SeoContentSection() {
       <div className="mx-auto max-w-6xl">
         <FadeIn>
           <SectionHeader
-            label="Nilai yang Saya Bawa"
-            title="Portofolio ini menunjukkan cara saya bekerja, bukan hanya daftar teknologi."
-            description="Target utamanya adalah HRD, rekruter, dan tim yang ingin menilai kecocokan saya sebagai Web Developer junior, PHP/Laravel Developer junior, WordPress Developer, atau IT Support."
+            label="Why Work With Me"
+            title="Proof of work, not just a list of technologies."
+            description="For international clients and remote teams evaluating a Laravel, TypeScript, and Kotlin Android developer."
           />
         </FadeIn>
 
@@ -75,7 +75,7 @@ export function SeoContentSection() {
         <FadeIn delay={0.16}>
           <div className="mt-8 rounded-[2rem] border border-border bg-card/70 p-6 sm:p-8">
             <h2 className="text-2xl font-semibold tracking-tight">
-              Cara membaca portofolio ini
+              How to read this portfolio
             </h2>
             <div className="mt-6 grid gap-5 md:grid-cols-3">
               {portfolioNotes.map((note) => (

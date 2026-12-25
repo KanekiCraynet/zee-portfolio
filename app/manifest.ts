@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Dzakri Phalosa Nugroho — Web Developer",
     short_name: "Dzakri",
     description:
-      "Portofolio Web Developer, administrasi, dan IT Support — Laravel, WordPress, CodeIgniter, dan operasional IT.",
+      "Portfolio of a full-stack developer available for remote work worldwide: Laravel, TypeScript, and Kotlin Android.",
     start_url: "/",
     display: "standalone",
     background_color: "#0C0C14",

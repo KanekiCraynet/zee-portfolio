@@ -1,6 +1,6 @@
 {
-  "title": "Platform Top-up & Pembayaran Tagihan (PPOB)",
-  "description": "Platform multi-layanan untuk top-up game, isi ulang dompet digital, dan pembayaran tagihan dengan integrasi API payment gateway dan validasi input transaksi.",
+  "title": "Top-up and Bill Payment Platform",
+  "description": "A multi-service platform for game top-ups, e-wallet top-ups, and bill payments with payment-gateway API integration and transaction validation.",
   "tags": [
     "CodeIgniter 4",
     "MySQL",
@@ -11,6 +11,6 @@
   "featured": true,
   "coverImageUrl": null,
   "coverColor": "violet",
-  "sortOrder": 3,
+  "sortOrder": 5,
   "status": "published"
 }

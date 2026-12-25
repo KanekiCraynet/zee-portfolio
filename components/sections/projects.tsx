@@ -14,11 +14,11 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
     <section id="projects" className="px-4 py-20 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <SectionHeader
-          label="Portofolio"
-          title="Proyek yang mencerminkan kemampuan teknis dan pengalaman kerja"
-          description="Setiap proyek dibangun dengan standar produksi: Laravel, WordPress, CodeIgniter, deployment, dan maintenance."
+          label="Selected Work"
+          title="Products and open-source work with public proof"
+          description="Android, Laravel, TypeScript, AI-agent tooling, and merged upstream contributions, built and verified for production."
         />
-        <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:gap-8">
           {featured.map((project, idx) => (
             <ProjectCard key={project.slug} project={project} index={idx} large={idx === 0} />
           ))}
@@ -32,7 +32,7 @@ function ProjectCard({ project, index, large = false }: { project: Project; inde
   return (
     <article className={cn(
       "group surface-card relative overflow-hidden rounded-3xl border border-border/70 bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg",
-      large && "lg:p-8"
+      large && "md:col-span-2 lg:p-8"
     )}>
       <div className="absolute right-0 top-0 h-32 w-32 translate-x-10 -translate-y-10 rounded-full bg-accent/10 blur-3xl transition-opacity group-hover:opacity-80" />
       
@@ -50,7 +50,7 @@ function ProjectCard({ project, index, large = false }: { project: Project; inde
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buka repositori GitHub ${project.title}`}
+                aria-label={`Open GitHub repository for ${project.title}`}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-background/60 text-muted-foreground transition-colors hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <Github className="h-4 w-4" />
@@ -61,7 +61,7 @@ function ProjectCard({ project, index, large = false }: { project: Project; inde
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buka live demo ${project.title}`}
+                aria-label={`Open live site for ${project.title}`}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-background/60 text-muted-foreground transition-colors hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <ExternalLink className="h-4 w-4" />
@@ -105,7 +105,7 @@ function ProjectCard({ project, index, large = false }: { project: Project; inde
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
               href={`/projects/${project.slug}`}
-              aria-label={`Lihat detail proyek ${project.title}`}
+              aria-label={`View project details for ${project.title}`}
               className="inline-flex items-center gap-2 px-3.5 py-1.5 text-sm font-medium rounded-full border border-border bg-background/60 text-foreground hover:border-accent hover:text-accent transition-colors"
             >
               View Details
@@ -115,7 +115,7 @@ function ProjectCard({ project, index, large = false }: { project: Project; inde
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buka repositori GitHub ${project.title}`}
+                aria-label={`Open GitHub repository for ${project.title}`}
                 className="inline-flex items-center gap-2 px-3.5 py-1.5 text-sm font-medium rounded-full border border-accent bg-accent/10 text-accent hover:bg-accent/20 transition-colors"
               >
                 <Github className="h-3 w-3" /> GitHub
@@ -126,7 +126,7 @@ function ProjectCard({ project, index, large = false }: { project: Project; inde
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buka live demo ${project.title}`}
+                aria-label={`Open live site for ${project.title}`}
                 className="inline-flex items-center gap-2 px-3.5 py-1.5 text-sm font-medium rounded-full border border-accent bg-accent/10 text-accent hover:bg-accent/20 transition-colors"
               >
                 <ExternalLink className="h-3 w-3" /> Live Demo

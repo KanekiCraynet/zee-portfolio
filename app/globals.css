@@ -57,7 +57,7 @@
   --secondary-foreground: #171717;
   
   /* Accent - Amber brand color */
-  --accent:               #D97706;
+  --accent:               #0F766E;
   --accent-foreground:    #FFFFFF;
   
   /* Cards & surfaces */
@@ -104,7 +104,7 @@
   --secondary-foreground: #EDEDED;
   
   /* Accent - Brighter amber for dark mode */
-  --accent:               #F59E0B;
+  --accent:               #2DD4BF;
   --accent-foreground:    #000000;
   
   /* Cards & surfaces */
@@ -167,7 +167,7 @@ body::before {
   inset: 0;
   pointer-events: none;
   z-index: -1;
-  opacity: 0.15;
+  opacity: 0.22;
   background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--foreground) 6%, transparent) 1px, transparent 0);
   background-size: 32px 32px;
   mask-image: linear-gradient(to bottom, transparent, black 10%, black 70%, transparent);
@@ -637,4 +637,11 @@ p {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Portfolio refresh: clearer hierarchy and mobile rhythm */
+section[id] { scroll-margin-top: 6rem; }
+.surface-card { box-shadow: var(--shadow-card); }
+@media (max-width: 640px) {
+  section[id] { padding-top: 4.5rem; padding-bottom: 4.5rem; }
 }

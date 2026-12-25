@@ -20,9 +20,9 @@ function getResend(): Resend {
 
 // ── Sender email ─────────────────────────────────────────────────────────────
 
-const SENDER_EMAIL = env.CONTACT_EMAIL || "admin@xenzee.site";
+const SENDER_EMAIL = env.CONTACT_EMAIL || "osanugroho03@gmail.com";
 const SENDER_NAME = "Portfolio Contact";
-const FROM_ADDRESS = `${SENDER_NAME} <contact@xenzee.site>`;
+const FROM_ADDRESS = `${SENDER_NAME} <contact@profile.kuromanga.id>`;
 const TO_ADDRESS = SENDER_EMAIL;
 
 // ── Rate limiter — get KV binding from Cloudflare context ────────────────────
@@ -134,7 +134,7 @@ export async function POST(req: Request) {
           <p style="white-space: pre-wrap; color: #555;">${escapeHtml(message)}</p>
           <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;" />
           <p style="color: #999; font-size: 12px;">
-            Sent from the portfolio contact form at xenzee.site
+            Sent from the portfolio contact form at profile.kuromanga.id
           </p>
         </div>
       `,

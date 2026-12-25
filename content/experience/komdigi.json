@@ -1,13 +1,13 @@
 {
-  "company": "Kementerian Komunikasi dan Digital RI (KOMDIGI)",
-  "role": "Magang — Administrasi & IT Support",
-  "period": "Jun 2023 — Des 2023",
-  "description": "Mengelola administrasi harian seperti penyusunan berkas, pengarsipan dokumen resmi, serta penanganan surat masuk/keluar. Sesekali membantu penanganan masalah jaringan dan perangkat IT staf, serta berkoordinasi dengan tim untuk memastikan operasional kantor berjalan lancar.",
+  "company": "Ministry of Communication and Digital Affairs",
+  "role": "Administration & IT Support Intern",
+  "period": "Jun 2023 — Dec 2023",
+  "description": "Managed daily administration, official document filing, and incoming/outgoing mail, while assisting staff with network and IT device issues.",
   "technologies": [
-    "Administrasi",
+    "Administration",
     "IT Support",
     "Troubleshooting",
-    "Jaringan"
+    "Networking"
   ],
-  "sortOrder": 2
+  "sortOrder": 3
 }

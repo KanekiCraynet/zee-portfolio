@@ -8,7 +8,7 @@ export function buildWebsiteJsonLd() {
     name: SITE_NAME,
     url: SITE_URL,
     description: SITE_DESCRIPTION,
-    inLanguage: "id-ID",
+    inLanguage: "en",
   };
 }
 
@@ -17,9 +17,9 @@ export function buildWebPageJsonLd() {
     "@type": "WebPage",
     "@id": `${SITE_URL}/#webpage`,
     url: SITE_URL,
-    name: "Web Developer Pekalongan | Laravel, WordPress & IT Support",
+    name: "Dzakri Phalosa Nugroho | Full-Stack Developer",
     description: SITE_DESCRIPTION,
-    inLanguage: "id-ID",
+    inLanguage: "en",
     isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}/#person` },
     mainEntity: { "@id": `${SITE_URL}/#person` },
@@ -29,7 +29,7 @@ export function buildWebPageJsonLd() {
         {
           "@type": "ListItem",
           position: 1,
-          name: "Beranda",
+          name: "Home",
           item: SITE_URL,
         },
       ],
@@ -86,7 +86,6 @@ export function buildPersonJsonLd(config: SiteConfig) {
       "PHP",
       "Laravel",
       "CodeIgniter",
-      "WordPress",
       "Next.js",
       "React",
       "TypeScript",
@@ -98,24 +97,24 @@ export function buildPersonJsonLd(config: SiteConfig) {
       "Redis",
       "REST API",
       "IT Support",
-      "Administrasi Sistem",
-      "Jaringan Komputer",
+      "Android Development",
+      "Jetpack Compose",
       "Linux",
       "Cloudflare Workers",
       "Git",
-      "Pembuatan Website",
+      "AI Agent Orchestration",
       "Company Profile Website",
       "Dashboard Admin",
     ],
     hasOccupation: {
       "@type": "Occupation",
-      name: "Web Developer",
+      name: "Full-Stack Developer",
       occupationLocation: {
         "@type": "City",
         name: "Pekalongan",
       },
-      description: "Membangun aplikasi web full-stack dan mendukung operasional IT",
-      skills: "Laravel, WordPress, CodeIgniter, PHP, JavaScript, MySQL, IT Support",
+      description: "Building production web and Android products for remote clients and teams worldwide",
+      skills: "Laravel, TypeScript, Kotlin, Android, PHP, JavaScript, PostgreSQL, MySQL",
     },
   };
 }
@@ -124,7 +123,7 @@ export function buildProjectItemListJsonLd(projects: Project[]) {
   return {
     "@type": "ItemList",
     "@id": `${SITE_URL}/#featured-projects`,
-    name: "Portofolio proyek Web Developer Pekalongan",
+    name: "Selected projects by Dzakri Phalosa Nugroho",
     itemListElement: projects.map((project, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -143,70 +142,45 @@ export function buildServiceJsonLd() {
   return {
     "@type": "Service",
     "@id": `${SITE_URL}/#web-development-service`,
-    name: "Jasa Web Developer Pekalongan",
-    serviceType: "Web Development dan IT Support",
+    name: "Remote Full-Stack Development Services",
+    serviceType: "Full-Stack Web and Android Development",
     provider: { "@id": `${SITE_URL}/#person` },
-    areaServed: [
-      { "@type": "City", name: "Pekalongan" },
-      { "@type": "City", name: "Batang" },
-      { "@type": "City", name: "Pemalang" },
-      { "@type": "City", name: "Tegal" },
-      { "@type": "City", name: "Brebes" },
-      { "@type": "City", name: "Kendal" },
-      { "@type": "City", name: "Semarang" },
-      { "@type": "AdministrativeArea", name: "Jawa Tengah" },
-      { "@type": "Country", name: "Indonesia" },
-    ],
+    areaServed: [{ "@type": "Place", name: "Worldwide (remote)" }],
     availableChannel: {
       "@type": "ServiceChannel",
       serviceUrl: SITE_URL,
     },
     description:
-      "Pembuatan website company profile, dashboard admin, aplikasi Laravel, pengelolaan WordPress, integrasi API, dan dukungan operasional IT.",
+      "Laravel and TypeScript web products, Kotlin Android apps, APIs, dashboards, deployment, testing, and maintenance for remote clients worldwide.",
     offers: {
       "@type": "Offer",
       availability: "https://schema.org/InStock",
       url: `${SITE_URL}/#contact`,
-      priceCurrency: "IDR",
+      priceCurrency: "USD",
     },
   };
 }
 
 const FAQ_QUESTIONS = [
   {
-    question: "Siapa Dzakri Phalosa Nugroho?",
+    question: "Who is Dzakri Phalosa Nugroho?",
     answer:
-      "Mahasiswa informatika dari Pekalongan yang juga kerja sebagai web developer. Pernah magang di KOMDIGI, part-time di warnet, dan ngerjain beberapa proyek web nyata. Stack utamanya Laravel, WordPress, dan sekarang mulai aktif pakai Next.js.",
+      "An Informatics graduate of Universitas Muhammadiyah Kendal Batang and a full-stack developer based in Pekalongan, Indonesia, available for remote clients and roles worldwide.",
   },
   {
-    question: "Tech stack apa yang dikuasai?",
+    question: "What is Dzakri's core tech stack?",
     answer:
-      "Untuk backend: PHP dengan Laravel atau CodeIgniter, MySQL, REST API. Frontend: JavaScript, Alpine.js, Tailwind CSS, dan belakangan Next.js sama React. Untuk deployment sudah coba Cloudflare Workers dan VPS Linux.",
+      "Laravel, TypeScript, and Kotlin Android, supported by PHP, JavaScript, Next.js, React, Jetpack Compose, PostgreSQL, MySQL, Redis, Supabase, and Cloudflare.",
   },
   {
-    question: "Bisa diajak freelance atau kerja full-time?",
+    question: "Is Dzakri available for remote work?",
     answer:
-      "Bisa. Untuk freelance bisa langsung kontak lewat form di bawah. Untuk posisi full-time atau magang, lebih enak diskusi dulu soal kecocokan posisi dan lokasi kerja.",
+      "Yes. Dzakri is open to remote freelance, contract, and full-time opportunities with international clients and teams.",
   },
   {
-    question: "Jenis proyek apa yang biasa dikerjakan?",
+    question: "What public work proves his experience?",
     answer:
-      "Company profile, dashboard admin, website toko atau UMKM, integrasi payment gateway, dan pengelolaan WordPress. Juga pernah handle setup jaringan dan IT support operasional sehari-hari.",
-  },
-  {
-    question: "Apakah bisa remote atau harus di Pekalongan?",
-    answer:
-      "Bisa remote untuk project-based. Kalau on-site, lebih mudah untuk wilayah Pekalongan dan sekitarnya seperti Batang, Pemalang, Tegal, atau Semarang.",
-  },
-  {
-    question: "Kenapa pilih web developer lokal Pekalongan?",
-    answer:
-      "Komunikasi lebih gampang, bisa meeting langsung, dan lebih paham kebutuhan bisnis lokal seperti UMKM atau toko di daerah. Tidak perlu bayar mahal seperti agensi Jakarta kalau kebutuhannya masih bisa ditangani lokal.",
-  },
-  {
-    question: "Apa yang bisa dilihat dari portofolio ini?",
-    answer:
-      "Proyek nyata yang pernah dikerjakan, bukan cuma latihan. Stack yang dipakai, cara menjelaskan masalah dan solusinya, serta pengalaman kerja dari magang sampai part-time. Cukup untuk gambaran awal sebelum interview.",
+      "Literate, Muse Agentic Orchestra, a Laravel company profile, and merged upstream pull requests to honox and PapaParse.",
   },
 ];
 

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getBlogPosts, getProjects } from "@/lib/content";
 
-const SITE_URL = "https://xenzee.site";
+const SITE_URL = "https://profile.kuromanga.id";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const posts = await getBlogPosts();

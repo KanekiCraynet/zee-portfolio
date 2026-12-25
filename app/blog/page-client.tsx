@@ -26,7 +26,7 @@ export function BlogPageClient({ initialPosts }: BlogPageClientProps) {
         <FadeIn>
           <SectionHeader
             label="Blog Web Development"
-            title="Artikel tentang Laravel, WordPress, Next.js, dan pengembangan website."
+            title="Notes on Laravel, TypeScript, Android, and production software."
             description="Catatan praktik teknis dari proyek dan pembelajaran yang relevan untuk Web Developer, terutama di ekosistem PHP dan JavaScript."
           />
         </FadeIn>

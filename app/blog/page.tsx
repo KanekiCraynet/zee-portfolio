@@ -4,9 +4,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { BlogPageClient } from "./page-client";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Blog Web Developer Pekalongan",
+  title: "Developer Notes",
   description:
-    "Catatan Dzakri Phalosa Nugroho tentang Laravel, WordPress, CodeIgniter, Next.js, TypeScript, dan praktik pengembangan website modern.",
+    "Notes by Dzakri Phalosa Nugroho on Laravel, TypeScript, Kotlin Android, and production software delivery.",
   path: "/blog",
 });
 

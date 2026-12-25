@@ -6,10 +6,10 @@ interface AboutSectionProps { config: SiteConfig; }
 
 export function AboutSection({ config }: AboutSectionProps) {
   const infoItems = [
-    { icon: MapPin, label: "Lokasi", value: config.location },
+    { icon: MapPin, label: "Location", value: config.location },
     { icon: Mail, label: "Email", value: config.email },
-    { icon: Briefcase, label: "Status", value: config.availability },
-    { icon: Languages, label: "Bahasa", value: config.languages },
+    { icon: Briefcase, label: "Availability", value: config.availability },
+    { icon: Languages, label: "Languages", value: config.languages },
   ];
 
   return (
@@ -18,8 +18,8 @@ export function AboutSection({ config }: AboutSectionProps) {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionHeader
-              label="Tentang Saya"
-              title="Pengembang web yang memahami kebutuhan teknis dan operasional"
+              label="About"
+              title="A developer who ships, tests, and maintains real products"
             />
           </div>
 
@@ -66,28 +66,27 @@ export function AboutSection({ config }: AboutSectionProps) {
                 <div className="mb-4 flex flex-wrap items-center gap-3">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">
                     <Calendar className="h-3 w-3" />
-                    Expected 2026
+                    Graduated 10 Sep 2026
                   </span>
                   <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
-                    Pendidikan
+                    Education
                   </span>
                 </div>
 
                 <h3 className="text-2xl font-bold leading-tight tracking-[-0.02em] text-foreground sm:text-3xl">
-                  S1 Teknik Informatika
+                  B.Sc. in Informatics
                 </h3>
                 <p className="mt-2 text-base font-medium text-muted-foreground">
                   Universitas Muhammadiyah Kendal Batang
                 </p>
 
                 <p className="mt-5 max-w-2xl text-sm leading-7 text-muted-foreground">
-                  Mahasiswa tingkat akhir dengan fokus pada pengembangan web, basis data, analisis sistem,
-                  dan administrasi jaringan. Berpengalaman membangun aplikasi berbasis Laravel, WordPress,
-                  dan CodeIgniter dengan standar produksi.
+                  Informatics graduate focused on full-stack web development, Android development,
+                  databases, APIs, and production delivery with automated testing and CI.
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-2.5">
-                  {["Web Development", "Database Design", "System Analysis", "Network Administration"].map((skill) => (
+                  {["Laravel", "TypeScript", "Kotlin Android", "Remote Worldwide"].map((skill) => (
                     <span
                       key={skill}
                       className="rounded-full border border-border/70 bg-background/80 px-4 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-accent/40 hover:bg-accent/5"

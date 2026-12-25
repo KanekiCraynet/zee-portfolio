@@ -1,58 +1,54 @@
 {
   "categories": [
     {
-      "category": "Web Development",
+      "category": "Core Development",
       "iconKey": "SiLaravel",
       "skills": [
         {
-          "name": "PHP",
-          "iconKey": "SiPhp"
-        },
-        {
-          "name": "Laravel 12",
+          "name": "Laravel",
           "iconKey": "SiLaravel"
         },
         {
-          "name": "CodeIgniter 4",
-          "iconKey": "SiCodeigniter"
+          "name": "TypeScript",
+          "iconKey": null
+        },
+        {
+          "name": "Kotlin",
+          "iconKey": null
+        },
+        {
+          "name": "PHP",
+          "iconKey": "SiPhp"
         },
         {
           "name": "JavaScript",
           "iconKey": "SiJavascript"
         },
         {
-          "name": "Alpine.js",
+          "name": "Next.js",
           "iconKey": null
         },
         {
-          "name": "Tailwind CSS v4",
+          "name": "React",
           "iconKey": null
         },
         {
-          "name": "HTML / CSS",
-          "iconKey": "SiHtml5"
-        },
-        {
-          "name": "Vite",
-          "iconKey": null
-        },
-        {
-          "name": "Chart.js",
-          "iconKey": null
-        },
-        {
-          "name": "Axios",
+          "name": "Jetpack Compose",
           "iconKey": null
         }
       ]
     },
     {
-      "category": "Backend, Database & Infra",
+      "category": "Backend & Data",
       "iconKey": "SiMysql",
       "skills": [
         {
           "name": "MySQL",
           "iconKey": "SiMysql"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconKey": null
         },
         {
           "name": "SQLite",
@@ -63,79 +59,83 @@
           "iconKey": null
         },
         {
+          "name": "Supabase",
+          "iconKey": null
+        },
+        {
+          "name": "REST API",
+          "iconKey": null
+        },
+        {
           "name": "Laravel Sanctum",
           "iconKey": null
         },
         {
-          "name": "Spatie Permissions",
-          "iconKey": null
-        },
-        {
-          "name": "Spatie Media Library",
-          "iconKey": null
-        },
+          "name": "CodeIgniter 4",
+          "iconKey": "SiCodeigniter"
+        }
+      ]
+    },
+    {
+      "category": "Delivery & Quality",
+      "iconKey": "SiGithub",
+      "skills": [
         {
           "name": "Git / GitHub",
           "iconKey": "SiGithub"
         },
         {
-          "name": "Dasar Linux",
+          "name": "CI/CD",
+          "iconKey": null
+        },
+        {
+          "name": "Automated Testing",
+          "iconKey": null
+        },
+        {
+          "name": "Code Review",
+          "iconKey": null
+        },
+        {
+          "name": "Cloudflare",
+          "iconKey": null
+        },
+        {
+          "name": "Linux",
           "iconKey": "SiLinux"
         },
         {
-          "name": "WordPress",
-          "iconKey": "SiWordpress"
-        }
-      ]
-    },
-    {
-      "category": "Administrasi & Operasional",
-      "iconKey": "SiLibreoffice",
-      "skills": [
-        {
-          "name": "Pengelolaan Dokumen",
+          "name": "Tailwind CSS",
           "iconKey": null
         },
         {
-          "name": "Pengarsipan",
-          "iconKey": null
-        },
-        {
-          "name": "Koordinasi Operasional",
-          "iconKey": null
-        },
-        {
-          "name": "Sistem Billing",
-          "iconKey": null
-        },
-        {
-          "name": "Komunikasi Jelas",
-          "iconKey": null
-        },
-        {
-          "name": "Teliti & Andal",
+          "name": "Alpine.js",
           "iconKey": null
         }
       ]
     },
     {
-      "category": "IT Support",
+      "category": "Operations",
       "iconKey": "SiLinux",
       "skills": [
         {
-          "name": "Troubleshooting Jaringan",
+          "name": "IT Support",
           "iconKey": null
         },
         {
-          "name": "Setup Perangkat Keras",
+          "name": "Network Troubleshooting",
           "iconKey": null
         },
         {
-          "name": "Monitoring Sistem",
+          "name": "System Monitoring",
           "iconKey": null
         },
         {
-          "name": "Workstation Check",
+          "name": "Documentation",
+          "iconKey": null
+        },
+        {
+          "name": "Remote Collaboration",
           "iconKey": null
         }
       ]

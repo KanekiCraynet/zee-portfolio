@@ -77,7 +77,7 @@ export default function Image() {
               marginTop: "8px",
             }}
           >
-            {["Laravel", "WordPress", "CodeIgniter", "Pekalongan"].map((item) => (
+            {["Laravel", "TypeScript", "Kotlin Android", "Remote Worldwide"].map((item) => (
               <div
                 key={item}
                 style={{
@@ -99,7 +99,7 @@ export default function Image() {
               marginTop: "8px",
             }}
           >
-            xenzee.site
+            profile.kuromanga.id
           </div>
         </div>
       </div>

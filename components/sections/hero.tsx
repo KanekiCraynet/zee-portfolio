@@ -17,7 +17,8 @@ export function HeroSection({ config }: HeroSectionProps) {
   ].filter(Boolean) as { href: string; label: string; icon: ComponentType<{ className?: string }> }[];
 
   return (
-    <section className="relative overflow-hidden px-4 pb-12 pt-20 sm:px-6 lg:px-8 lg:pb-20 lg:pt-28">
+    <section className="relative overflow-hidden px-4 pb-14 pt-28 sm:px-6 lg:px-8 lg:pb-24 lg:pt-36">
+      <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[34rem] bg-[radial-gradient(circle_at_20%_0%,color-mix(in_srgb,var(--accent)_18%,transparent),transparent_42%),radial-gradient(circle_at_85%_10%,color-mix(in_srgb,var(--ring)_14%,transparent),transparent_38%)]" />
       <div className="mx-auto grid w-full max-w-6xl items-center gap-10 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <div className="flex flex-wrap items-center gap-2">
@@ -26,7 +27,7 @@ export function HeroSection({ config }: HeroSectionProps) {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
               </span>
-              Available for work
+              Available for remote work
             </span>
             <span className={badgeClasses + " border-border bg-card/70 text-muted-foreground"}>
               <MapPin className="h-4 w-4" />
@@ -34,7 +35,7 @@ export function HeroSection({ config }: HeroSectionProps) {
             </span>
           </div>
 
-          <h1 className="mt-6 max-w-4xl text-6xl font-semibold leading-[0.92] tracking-[-0.08em] text-foreground sm:text-7xl lg:text-8xl">
+          <h1 className="mt-6 max-w-4xl text-5xl font-semibold leading-[0.95] sm:text-7xl tracking-[-0.08em] text-foreground lg:text-8xl">
             {config.name}
             <span className="mt-4 block max-w-3xl text-2xl font-medium leading-tight tracking-[-0.04em] text-muted-foreground sm:text-3xl lg:text-4xl">
               {config.tagline}
@@ -52,13 +53,19 @@ export function HeroSection({ config }: HeroSectionProps) {
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <a href="#projects" className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background transition-transform hover:-translate-y-0.5">
-              Lihat Portofolio
+              View selected work
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
+            {!config.resumeUrl && config.githubUrl && (
+              <a href={config.githubUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card/80 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-card">
+                <SiGithub className="h-4 w-4" />
+                View GitHub
+              </a>
+            )}
             {config.resumeUrl && (
               <a href={config.resumeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card/80 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-card">
                 <FileDown className="h-4 w-4" />
-                Unduh CV
+                Download CV
               </a>
             )}
           </div>
@@ -89,12 +96,12 @@ export function HeroSection({ config }: HeroSectionProps) {
                   priority
                   placeholder="blur"
                   blurDataURL="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MjAiIGhlaWdodD0iNjIwIiB2aWV3Qm94PSIwIDAgNTIwIDYyMCI+PHJlY3Qgd2lkdGg9IjUyMCIgaGVpZ2h0PSI2MjAiIGZpbGw9IiMxNzE3MUEiLz48L3N2Zz4="
-                  className="h-[32rem] w-full object-cover object-center"
+                  className="h-[24rem] w-full object-cover object-center sm:h-[30rem] lg:h-[32rem]"
                 />
               ) : (
-                <div className="flex h-[32rem] items-center justify-center text-7xl font-semibold text-foreground">D</div>
+                <div className="flex h-[24rem] items-center justify-center text-7xl font-semibold text-foreground sm:h-[30rem] lg:h-[32rem]">D</div>
               )}
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 text-white">
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/55 to-transparent p-6 text-white">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">Professional Profile</p>
                 <p className="mt-1 text-xl font-semibold tracking-tight">{config.profileLabel}</p>
               </div>
@@ -102,8 +109,8 @@ export function HeroSection({ config }: HeroSectionProps) {
             <div className="grid grid-cols-3 border-t border-border/70 text-center">
               {[
                 { value: config.statsProjects, label: "Projects" },
-                { value: config.statsYears, label: "Years" },
-                { value: config.statsSkills, label: "Skills" },
+                { value: config.statsYears, label: "OSS PRs merged" },
+                { value: config.statsSkills, label: "Core stacks" },
               ].map((stat) => (
                 <div key={stat.label} className="border-r border-border/70 px-2 py-4 last:border-r-0">
                   <div className="text-2xl font-semibold tracking-tight text-foreground">{stat.value}</div>

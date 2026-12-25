@@ -1,13 +1,13 @@
 {
-  "company": "Warnet (Internet Cafe)",
-  "role": "Staf Part-time",
-  "period": "Jan 2025 — Agu 2025",
-  "description": "Melayani pelanggan di kasir, input billing, pengantaran pesanan, dan penanganan permintaan langsung. Memantau jaringan warnet, mendiagnosis gangguan koneksi umum, serta melakukan pengecekan rutin workstation dan perangkat.",
+  "company": "Internet Café",
+  "role": "Part-time Staff, Customer Service & IT Operations",
+  "period": "Jan 2025 — Aug 2025",
+  "description": "Handled front-desk billing and customer requests, monitored the network, diagnosed common connection issues, and performed routine workstation and device checks.",
   "technologies": [
-    "Jaringan",
+    "Networking",
     "Billing System",
     "Hardware",
     "Troubleshooting"
   ],
-  "sortOrder": 3
+  "sortOrder": 2
 }

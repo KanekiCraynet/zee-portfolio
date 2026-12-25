@@ -1,6 +1,6 @@
 {
-  "title": "Website Company Profile — PT Lestari Jaya Bangsa",
-  "description": "Aplikasi web full-stack untuk profil perusahaan yang dibangun mandiri dari nol saat magang, mencakup backend Laravel, RBAC, media library, dan frontend modern.",
+  "title": "Company Profile — PT Lestari Jaya Bangsa",
+  "description": "A full-stack company profile built independently during an internship, with Laravel backend, role-based access control, media management, caching, queues, and a modern frontend.",
   "tags": [
     "Laravel",
     "Tailwind CSS",
@@ -13,6 +13,6 @@
   "featured": true,
   "coverImageUrl": null,
   "coverColor": "emerald",
-  "sortOrder": 1,
+  "sortOrder": 3,
   "status": "published"
 }

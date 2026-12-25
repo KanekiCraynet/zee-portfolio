@@ -12,9 +12,9 @@ export function ExperienceSection({ experiences }: ExperienceSectionProps) {
       <div className="mx-auto max-w-6xl">
         <FadeIn>
           <SectionHeader
-            label="Pengalaman"
-            title="Perjalanan profesional di web dev, administrasi, dan IT"
-            description="Setiap entri menyertakan tanggung jawab konkret, teknologi, dan hasil nyata."
+            label="Experience"
+            title="Experience across product development and operations"
+            description="Independent product work, internship delivery, customer-facing IT operations, and public-sector administration."
           />
         </FadeIn>
 
@@ -30,7 +30,7 @@ export function ExperienceSection({ experiences }: ExperienceSectionProps) {
                       {exp.period}
                     </span>
                     <p className="mt-5 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                      Perusahaan
+                      Organization
                     </p>
                     <p className="mt-1.5 text-lg font-semibold leading-snug tracking-[-0.01em] text-foreground">
                       {exp.company}

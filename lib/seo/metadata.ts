@@ -4,7 +4,7 @@ import { SITE_URL, SITE_NAME, SITE_DESCRIPTION, SITE_KEYWORDS } from "./constant
 export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Web Developer Pekalongan | Laravel & WordPress",
+    default: "Dzakri Phalosa Nugroho | Full-Stack Developer",
     template: "%s | Dzakri Nugroho",
   },
   description: SITE_DESCRIPTION,
@@ -14,33 +14,33 @@ export const rootMetadata: Metadata = {
   creator: "Dzakri Phalosa Nugroho",
   publisher: "Dzakri Phalosa Nugroho",
   category: "portfolio",
-  classification: "Web Development, IT Support, Portfolio",
+  classification: "Full-Stack Development, Android Development, Portfolio",
   alternates: {
     canonical: "/",
     languages: {
-      "id-ID": "/",
+      "en": "/",
       "x-default": "/",
     },
   },
   openGraph: {
     type: "website",
-    locale: "id_ID",
+    locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Web Developer Pekalongan | Laravel & WordPress",
+    title: "Dzakri Phalosa Nugroho | Full-Stack Developer",
     description: SITE_DESCRIPTION,
     images: [
       {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: "Dzakri Phalosa Nugroho — Web Developer & IT Support Pekalongan",
+        alt: "Dzakri Phalosa Nugroho — Full-Stack Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Developer Pekalongan | Laravel & WordPress",
+    title: "Dzakri Phalosa Nugroho | Full-Stack Developer",
     description: SITE_DESCRIPTION,
     images: [`${SITE_URL}/opengraph-image`],
   },

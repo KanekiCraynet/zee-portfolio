@@ -8,12 +8,12 @@ import { cn } from "@/lib/utils";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const navLinks = [
-  { href: "#about", label: "Tentang" },
-  { href: "#projects", label: "Portofolio" },
-  { href: "#skills", label: "Keahlian" },
-  { href: "#experience", label: "Pengalaman" },
+  { href: "#about", label: "About" },
+  { href: "#projects", label: "Work" },
+  { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
   { href: "/blog", label: "Blog" },
-  { href: "#contact", label: "Kontak" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function Header() {
@@ -45,7 +45,7 @@ export function Header() {
   return (
     <header className="fixed left-0 right-0 top-4 z-50 px-3 sm:px-6">
       <nav
-        aria-label="Navigasi utama"
+        aria-label="Main navigation"
         className={cn(
           "mx-auto max-w-6xl rounded-full border px-3 transition-all duration-300",
           isScrolled
@@ -56,7 +56,7 @@ export function Header() {
         <div className="flex h-14 items-center justify-between">
           <Link
             href="/"
-            aria-label="Ke beranda Dzakri Phalosa Nugroho"
+            aria-label="Dzakri Phalosa Nugroho home"
             className="group flex items-center gap-2 rounded-full pr-3 text-sm font-semibold tracking-tight"
           >
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-foreground text-background transition-transform group-hover:rotate-6">
@@ -97,7 +97,7 @@ export function Header() {
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card/70 transition-colors hover:bg-accent/20"
-              aria-label={isMobileMenuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
+              aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={isMobileMenuOpen}
               aria-controls="mobile-navigation"
             >

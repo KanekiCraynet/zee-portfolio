@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/keystatic/"],
       },
     ],
-    host: "https://xenzee.site",
-    sitemap: "https://xenzee.site/sitemap.xml",
+    host: "https://profile.kuromanga.id",
+    sitemap: "https://profile.kuromanga.id/sitemap.xml",
   };
 }

@@ -1,8 +1,8 @@
 {
   "company": "PT Lestari Jaya Bangsa",
-  "role": "Magang Web Developer (Program Kampus)",
+  "role": "Web Developer Intern",
   "period": "Feb 2025 — Jul 2025",
-  "description": "Membangun website company profile secara mandiri dari nol sebagai developer tunggal. Backend menggunakan Laravel 12.x, SQLite, Redis queue/cache, Laravel Sanctum, Spatie Permissions untuk RBAC 3 level, dan Spatie Media Library; frontend menggunakan Tailwind CSS v4, Alpine.js, Chart.js, Vite, dan Axios.",
+  "description": "Built a company profile website independently from scratch as the sole developer. Backend: Laravel 12, SQLite, Redis queue/cache, Laravel Sanctum, Spatie Permissions for three-level RBAC, and Spatie Media Library. Frontend: Tailwind CSS v4, Alpine.js, Chart.js, Vite, and Axios.",
   "technologies": [
     "Laravel 12",
     "SQLite",

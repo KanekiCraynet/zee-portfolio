@@ -1,0 +1,17 @@
+{
+  "title": "Literate — Android Reading App",
+  "description": "A Kotlin and Jetpack Compose reading app for novels and comics, with multi-provider catalogs, synchronized collections and progress, downloads, Supabase Row Level Security, and VoxNexus on-device translation.",
+  "tags": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Supabase",
+    "Android"
+  ],
+  "liveUrl": "https://kuromanga.id/",
+  "githubUrl": "https://github.com/KanekiCraynet/literate",
+  "featured": true,
+  "coverImageUrl": null,
+  "coverColor": "emerald",
+  "sortOrder": 1,
+  "status": "published"
+}

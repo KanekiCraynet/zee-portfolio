@@ -1,0 +1,14 @@
+{
+  "company": "Independent / Freelance",
+  "role": "Software Developer",
+  "period": "2025 — Present",
+  "description": "Building Literate for Android and Muse Agentic Orchestra, shipping public releases with automated tests, CI, external code review, and live verification. Also contributing merged pull requests to honox and PapaParse.",
+  "technologies": [
+    "Kotlin",
+    "TypeScript",
+    "Laravel",
+    "Supabase",
+    "GitHub Actions"
+  ],
+  "sortOrder": 0
+}

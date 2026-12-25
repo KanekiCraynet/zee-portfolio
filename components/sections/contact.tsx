@@ -124,9 +124,9 @@ export function ContactSection({ config }: ContactSectionProps) {
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <FadeIn>
             <SectionHeader
-              label="Kontak"
-              title="Terbuka untuk peluang kerja dan kolaborasi"
-              description="Kirim pesan via form, atau hubungi langsung lewat email: osanugroho03@gmail.com"
+              label="Contact"
+              title="Open to remote clients and roles worldwide"
+              description="Send a message through the form, or email me directly at osanugroho03@gmail.com"
             />
             <SocialLinks config={config} showLabels className="mt-8" />
           </FadeIn>

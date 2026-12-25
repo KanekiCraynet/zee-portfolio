@@ -11,12 +11,8 @@
   },
   "routes": [
     {
-      "pattern": "xenzee.site/*",
-      "zone_name": "xenzee.site"
-    },
-    {
-      "pattern": "www.xenzee.site/*",
-      "zone_name": "xenzee.site"
+      "pattern": "profile.kuromanga.id/*",
+      "zone_name": "kuromanga.id"
     }
   ],
   "kv_namespaces": [
@@ -28,6 +24,6 @@
   "vars": {
     "NEXT_PUBLIC_GITHUB_OWNER": "KanekiCraynet",
     "NEXT_PUBLIC_GITHUB_REPO": "zee-portfolio",
-    "CONTACT_EMAIL": "admin@xenzee.site"
+    "CONTACT_EMAIL": "osanugroho03@gmail.com"
   },
 }
