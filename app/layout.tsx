@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { BackToTop } from "@/components/back-to-top";
 import { Providers } from "@/components/providers";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
@@ -23,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" suppressHydrationWarning>
-      <body className="antialiased min-h-screen flex flex-col">
+      <body className="antialiased min-h-screen flex flex-col bg-[#f7f3ea] text-neutral-950">
   <a
     href="#main-content"
     className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-foreground focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-background focus:outline-none focus:ring-2 focus:ring-ring"
@@ -36,7 +35,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
-          <BackToTop />
+          
         </Providers>
       </body>
     </html>

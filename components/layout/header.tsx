@@ -1,137 +1,21 @@
 "use client";
-
-import { useState, useEffect } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "motion/react";
-import { Menu, X } from "lucide-react";
-import { cn } from "@/lib/utils";
-import { ThemeToggle } from "@/components/theme-toggle";
-
-const navLinks = [
-  { href: "#about", label: "About" },
-  { href: "#projects", label: "Work" },
-  { href: "#skills", label: "Skills" },
-  { href: "#experience", label: "Experience" },
-  { href: "/blog", label: "Blog" },
-  { href: "#contact", label: "Contact" },
-];
-
-export function Header() {
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState("");
-
-  useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 20);
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  useEffect(() => {
-    const sectionIds = navLinks.filter((l) => l.href.startsWith("#")).map((l) => l.href.slice(1));
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) if (entry.isIntersecting) setActiveSection(entry.target.id);
-      },
-      { rootMargin: "-40% 0px -55% 0px" }
-    );
-    for (const id of sectionIds) {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    }
-    return () => observer.disconnect();
-  }, []);
-
-  return (
-    <header className="fixed left-0 right-0 top-4 z-50 px-3 sm:px-6">
-      <nav
-        aria-label="Main navigation"
-        className={cn(
-          "mx-auto max-w-6xl rounded-full border px-3 transition-all duration-300",
-          isScrolled
-            ? "border-border/80 bg-background/78 shadow-lg shadow-foreground/5 backdrop-blur-xl"
-            : "border-transparent bg-background/30 backdrop-blur-sm"
-        )}
-      >
-        <div className="flex h-14 items-center justify-between">
-          <Link
-            href="/"
-            aria-label="Dzakri Phalosa Nugroho home"
-            className="group flex items-center gap-2 rounded-full pr-3 text-sm font-semibold tracking-tight"
-          >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-foreground text-background transition-transform group-hover:rotate-6">
-              Z
-            </span>
-            <span>Dzakri</span>
-          </Link>
-
-          <div className="hidden items-center gap-1 md:flex">
-            {navLinks.map((link) => {
-              const isActive = link.href.startsWith("#") && activeSection === link.href.slice(1);
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  aria-current={isActive ? "page" : undefined}
-                  className={cn(
-                    "relative rounded-full px-3.5 py-2 text-sm font-medium transition-colors duration-200",
-                    isActive ? "text-foreground" : "text-muted-foreground hover:bg-card/70 hover:text-foreground"
-                  )}
-                >
-                  {link.label}
-                  {isActive && (
-                    <motion.span
-                      layoutId="active-nav-pill"
-                      className="absolute inset-0 -z-10 rounded-full bg-card shadow-sm"
-                      transition={{ type: "spring", stiffness: 320, damping: 32 }}
-                    />
-                  )}
-                </Link>
-              );
-            })}
-            <div className="ml-1"><ThemeToggle /></div>
-          </div>
-
-          <div className="flex items-center gap-2 md:hidden">
-            <ThemeToggle />
-            <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card/70 transition-colors hover:bg-accent/20"
-              aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-              aria-expanded={isMobileMenuOpen}
-              aria-controls="mobile-navigation"
-            >
-              {isMobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
-            </button>
-          </div>
-        </div>
-
-        <AnimatePresence>
-          {isMobileMenuOpen && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.2, ease: "easeInOut" }}
-              id="mobile-navigation"
-              className="overflow-hidden md:hidden"
-            >
-              <div className="grid gap-1 border-t border-border/60 py-3">
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    onClick={() => setIsMobileMenuOpen(false)}
-                    className="rounded-2xl px-4 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </nav>
-    </header>
-  );
+import { usePathname } from "next/navigation";
+const nav=[["Home","/"],["Work","/work"],["Services","/services"],["Background","/background"],["Contact","/contact"]];
+export function Header(){
+ const path=usePathname();
+ return <>
+  <header className="fixed inset-x-0 top-0 z-50 border-b border-black/5 bg-[#f7f3ea]/90 backdrop-blur">
+   <nav aria-label="Main navigation" className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
+    <Link href="/" className="font-serif text-xl font-semibold">Dzakri</Link>
+    <div className="hidden items-center gap-1 md:flex">{nav.map(([label,href])=>
+     <Link key={href} href={href} aria-current={path===href?"page":undefined} className={`rounded-full px-4 py-2 text-sm font-medium ${path===href?"bg-neutral-950 text-white":"text-neutral-700 hover:bg-black/5"}`}>{label}</Link>)}
+    </div>
+    <a href="mailto:osanugroho03@gmail.com" className="rounded-full bg-red-800 px-4 py-2 text-sm font-semibold text-white md:hidden">Email</a>
+   </nav>
+  </header>
+  <nav aria-label="Mobile navigation" className="fixed inset-x-3 bottom-3 z-50 grid grid-cols-5 rounded-full bg-neutral-950/95 p-1.5 shadow-2xl backdrop-blur md:hidden">
+   {nav.map(([label,href])=><Link key={href} href={href} aria-current={path===href?"page":undefined} className={`rounded-full px-1 py-2.5 text-center text-[11px] font-semibold ${path===href?"bg-white text-neutral-950":"text-neutral-300"}`}>{label}</Link>)}
+  </nav>
+ </>;
 }
