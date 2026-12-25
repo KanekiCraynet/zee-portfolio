@@ -22,7 +22,12 @@ function getResend(): Resend {
 
 const SENDER_EMAIL = env.CONTACT_EMAIL || "osanugroho03@gmail.com";
 const SENDER_NAME = "Portfolio Contact";
-const FROM_ADDRESS = `${SENDER_NAME} <contact@profile.kuromanga.id>`;
+// profile.kuromanga.id is not verified in Resend (no DKIM/SPF records), so a
+// custom sender is rejected with 500. onboarding@resend.dev is Resend's
+// verified sender and can deliver to the account owner (TO_ADDRESS);
+// replyTo carries the visitor's address. Swap back once the domain is
+// verified in Resend.
+const FROM_ADDRESS = `${SENDER_NAME} <onboarding@resend.dev>`;
 const TO_ADDRESS = SENDER_EMAIL;
 
 // ── Rate limiter — get KV binding from Cloudflare context ────────────────────

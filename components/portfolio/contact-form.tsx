@@ -16,6 +16,6 @@ export function ContactForm(){
   <label className="grid gap-2 text-sm font-medium">Message<textarea required name="message" rows={6} className={field} placeholder="What are we building?"/></label>
   <button disabled={state==="sending"} className="rounded-full bg-neutral-900 px-6 py-3.5 font-semibold text-white disabled:opacity-60">{state==="sending"?"Sending…":"Send message"}</button>
   {state==="sent"&&<p role="status" className="text-green-800">Message sent. I’ll reply by email.</p>}
-  {state==="error"&&<p role="alert" className="text-red-800">Sending failed. Email me directly instead.</p>}
+  {state==="error"&&<p role="alert" className="text-red-800">Sending failed. <a className="font-semibold underline" href="mailto:osanugroho03@gmail.com">Email me directly instead.</a></p>}
  </form>;
 }
