@@ -180,7 +180,7 @@ const FAQ_QUESTIONS = [
   {
     question: "What public work proves his experience?",
     answer:
-      "Literate, Muse Agentic Orchestra, a Laravel company profile, and merged upstream pull requests to honox and PapaParse.",
+      "Five merged upstream pull requests to zhinea/tinydroid, Literate, Muse Agentic Orchestra, KomikStream, and merged work in PapaParse and honox.",
   },
 ];
 

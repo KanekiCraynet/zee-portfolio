@@ -21,7 +21,7 @@ export function HomePage(){return <div className="mx-auto grid w-full max-w-6xl 
  <section>
   <p className="text-xs font-semibold uppercase tracking-[0.22em] text-red-800">Dzakri Phalosa Nugroho · Indonesia · Remote worldwide</p>
   <h1 className="mt-5 font-serif text-6xl leading-[0.98] tracking-tight text-neutral-950 sm:text-7xl">I build web and Android products for clients abroad.</h1>
-  <p className="mt-6 max-w-xl text-lg leading-8 text-neutral-700">Full-stack developer working with Laravel, TypeScript, and Kotlin. I take products from the first version to a release people can actually use.</p>
+  <p className="mt-6 max-w-xl text-lg leading-8 text-neutral-700">Full-Stack Developer | Android & Open Source | Agentic QA. Working with TypeScript, Kotlin, and Laravel. I take products from the first version to a release people can actually use.</p>
   <Actions/>
   <div className="mt-12 grid gap-3 sm:grid-cols-3">
    {[["Work","Products and open source","/work"],["Services","What I can build for you","/services"],["Background","Experience and education","/background"]].map(([t,d,h])=>
@@ -35,10 +35,12 @@ export function HomePage(){return <div className="mx-auto grid w-full max-w-6xl 
 </div>;}
 
 const work=[
+ ["Tinydroid","5 merged upstream PRs","Android compatibility layer (zhinea/tinydroid): lent-app lookup (#63), serve layout (#65), media-effects race (#127), archive extraction cap (#128), and activity result cancellation (#140), all merged upstream.","https://github.com/zhinea/tinydroid/pulls?q=is%3Apr+author%3AKanekiCraynet+is%3Amerged"],
  ["Literate","Android novel and comic reader","A Kotlin and Jetpack Compose app with synced collections, downloads, account sign-in, and on-device translation. Built and released independently.","https://github.com/KanekiCraynet/literate"],
  ["Muse Agentic Orchestra","Open-source agent workflow","A public framework for routing work between AI agents, handing tasks over cleanly, and checking results before delivery.","https://github.com/KanekiCraynet/muse-agentic-orchestra"],
+ ["KomikStream","Reading platform, paused","Manga, manhwa, and manhua reading platform with catalog, multi-mode reader, bookmarks, and reading history. React Router 7, TypeScript, Prisma. Currently paused.","https://github.com/KanekiCraynet/komikstream"],
+ ["Open source","tinydroid, PapaParse, and honox","Contributions reviewed and merged upstream. Small changes, handled properly, in projects other people depend on.","https://github.com/KanekiCraynet"],
  ["Company profile website","Laravel web application","Built as the sole developer during an internship, including content management, role-based access, media, and reporting views.","https://github.com/KanekiCraynet/profile-company"],
- ["Open source","honox and PapaParse","Contributions reviewed and merged upstream. Small changes, handled properly, in projects other people depend on.","https://github.com/KanekiCraynet"],
 ];
 export function WorkPage(){return <Shell eyebrow="Work" title="Selected work, without the noise." intro="A few things I have built or contributed to. Each one links to the code or project, so you can judge the work directly.">
  <div className="divide-y divide-black/10 border-y border-black/10">{work.map(([name,kind,desc,href],i)=>
@@ -68,7 +70,7 @@ const background=[
 export function BackgroundPage(){return <Shell eyebrow="Background" title="How I got here." intro="I studied informatics, worked in IT operations, built a production website during my internship, and now develop products independently.">
  <div className="divide-y divide-black/10 border-y border-black/10">{background.map(([date,role,desc])=>
  <article key={role} className="grid gap-2 py-7 md:grid-cols-[11rem_1fr_1.3fr] md:gap-8"><p className="font-mono text-sm text-red-800">{date}</p><h2 className="text-xl font-semibold">{role}</h2><p className="leading-8 text-neutral-700">{desc}</p></article>)}</div>
- <p className="mt-8 max-w-2xl leading-8 text-neutral-700">My main tools are Laravel, TypeScript, and Kotlin Android. I choose the rest based on the product, not the other way around.</p>
+ <p className="mt-8 max-w-2xl leading-8 text-neutral-700">My main tools are TypeScript, Kotlin Android, and Laravel, with agentic QA for verification. I choose the rest based on the product, not the other way around.</p>
 </Shell>;}
 
 export function ContactPage(){return <Shell eyebrow="Contact" title="Tell me what you are building." intro="For client work, remote roles, or a product that needs finishing. I reply by email.">
