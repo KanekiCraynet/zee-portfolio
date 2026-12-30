@@ -1,17 +1,17 @@
 {
   "title": "Open Source Contributions",
-  "description": "Merged upstream pull requests to honox and PapaParse, with additional public work across Android, web frameworks, CSV tooling, and developer infrastructure.",
+  "description": "Merged upstream pull requests to zhinea/tinydroid (5), PapaParse, and honox, with additional public work across Android, web frameworks, CSV tooling, and developer infrastructure.",
   "tags": [
-    "honox",
+    "tinydroid",
     "PapaParse",
-    "TypeScript",
-    "JavaScript"
+    "honox",
+    "TypeScript"
   ],
   "liveUrl": null,
   "githubUrl": "https://github.com/KanekiCraynet",
   "featured": true,
   "coverImageUrl": null,
   "coverColor": "indigo",
-  "sortOrder": 4,
+  "sortOrder": 5,
   "status": "published"
 }

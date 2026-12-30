@@ -2,6 +2,25 @@ import type { Project } from "./types";
 
 const PROJECTS: Project[] = [
   {
+    "slug": "tinydroid",
+    "title": "Tinydroid — Upstream Contributions",
+    "description": "Android compatibility layer (zhinea/tinydroid): 5 merged upstream PRs — lent-app lookup (#63), serve layout (#65), media-effects race (#127), archive extraction cap (#128), and activity result cancellation (#140).",
+    "tags": [
+      "Android",
+      "Java",
+      "Rust",
+      "Open Source",
+      "Agentic QA"
+    ],
+    "liveUrl": null,
+    "githubUrl": "https://github.com/zhinea/tinydroid/pulls?q=is%3Apr+author%3AKanekiCraynet+is%3Amerged",
+    "featured": true,
+    "coverImageUrl": null,
+    "coverColor": "indigo",
+    "sortOrder": 1,
+    "status": "published"
+  },
+  {
     "slug": "literate",
     "title": "Literate — Android Reading App",
     "description": "A Kotlin and Jetpack Compose reading app for novels and comics, with multi-provider catalogs, synchronized collections and progress, downloads, Supabase Row Level Security, and VoxNexus on-device translation.",
@@ -16,7 +35,7 @@ const PROJECTS: Project[] = [
     "featured": true,
     "coverImageUrl": null,
     "coverColor": "emerald",
-    "sortOrder": 1,
+    "sortOrder": 2,
     "status": "published"
   },
   {
@@ -34,7 +53,43 @@ const PROJECTS: Project[] = [
     "featured": true,
     "coverImageUrl": null,
     "coverColor": "violet",
-    "sortOrder": 2,
+    "sortOrder": 3,
+    "status": "published"
+  },
+  {
+    "slug": "komikstream",
+    "title": "KomikStream — Reading Platform (Paused)",
+    "description": "Manga, manhwa, and manhua reading platform with catalog, multi-mode reader, bookmarks, and reading history. React Router 7, TypeScript, Prisma. Currently paused.",
+    "tags": [
+      "React Router 7",
+      "TypeScript",
+      "Prisma",
+      "Tailwind CSS"
+    ],
+    "liveUrl": null,
+    "githubUrl": "https://github.com/KanekiCraynet/komikstream",
+    "featured": true,
+    "coverImageUrl": null,
+    "coverColor": "violet",
+    "sortOrder": 4,
+    "status": "published"
+  },
+  {
+    "slug": "open-source-contributions",
+    "title": "Open Source Contributions",
+    "description": "Merged upstream pull requests to zhinea/tinydroid (5), PapaParse, and honox, with additional public work across Android, web frameworks, CSV tooling, and developer infrastructure.",
+    "tags": [
+      "tinydroid",
+      "PapaParse",
+      "honox",
+      "TypeScript"
+    ],
+    "liveUrl": null,
+    "githubUrl": "https://github.com/KanekiCraynet",
+    "featured": true,
+    "coverImageUrl": null,
+    "coverColor": "indigo",
+    "sortOrder": 5,
     "status": "published"
   },
   {
@@ -50,28 +105,10 @@ const PROJECTS: Project[] = [
     ],
     "liveUrl": null,
     "githubUrl": "https://github.com/KanekiCraynet/profile-company",
-    "featured": true,
+    "featured": false,
     "coverImageUrl": null,
     "coverColor": "emerald",
-    "sortOrder": 3,
-    "status": "published"
-  },
-  {
-    "slug": "open-source-contributions",
-    "title": "Open Source Contributions",
-    "description": "Merged upstream pull requests to honox and PapaParse, with additional public work across Android, web frameworks, CSV tooling, and developer infrastructure.",
-    "tags": [
-      "honox",
-      "PapaParse",
-      "TypeScript",
-      "JavaScript"
-    ],
-    "liveUrl": null,
-    "githubUrl": "https://github.com/KanekiCraynet",
-    "featured": true,
-    "coverImageUrl": null,
-    "coverColor": "indigo",
-    "sortOrder": 4,
+    "sortOrder": 9,
     "status": "published"
   },
   {
@@ -88,7 +125,7 @@ const PROJECTS: Project[] = [
     "featured": true,
     "coverImageUrl": null,
     "coverColor": "violet",
-    "sortOrder": 5,
+    "sortOrder": 10,
     "status": "published"
   }
 ];

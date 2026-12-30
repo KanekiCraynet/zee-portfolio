@@ -1,0 +1,18 @@
+{
+  "title": "Tinydroid — Upstream Contributions",
+  "description": "Android compatibility layer (zhinea/tinydroid): 5 merged upstream PRs — lent-app lookup (#63), serve layout (#65), media-effects race (#127), archive extraction cap (#128), and activity result cancellation (#140).",
+  "tags": [
+    "Android",
+    "Java",
+    "Rust",
+    "Open Source",
+    "Agentic QA"
+  ],
+  "liveUrl": null,
+  "githubUrl": "https://github.com/zhinea/tinydroid/pulls?q=is%3Apr+author%3AKanekiCraynet+is%3Amerged",
+  "featured": true,
+  "coverImageUrl": null,
+  "coverColor": "indigo",
+  "sortOrder": 1,
+  "status": "published"
+}

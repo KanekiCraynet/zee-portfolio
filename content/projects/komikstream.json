@@ -1,0 +1,17 @@
+{
+  "title": "KomikStream — Reading Platform (Paused)",
+  "description": "Manga, manhwa, and manhua reading platform with catalog, multi-mode reader, bookmarks, and reading history. React Router 7, TypeScript, Prisma. Currently paused.",
+  "tags": [
+    "React Router 7",
+    "TypeScript",
+    "Prisma",
+    "Tailwind CSS"
+  ],
+  "liveUrl": null,
+  "githubUrl": "https://github.com/KanekiCraynet/komikstream",
+  "featured": true,
+  "coverImageUrl": null,
+  "coverColor": "violet",
+  "sortOrder": 4,
+  "status": "published"
+}

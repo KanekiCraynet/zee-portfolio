@@ -10,9 +10,9 @@
   ],
   "liveUrl": null,
   "githubUrl": "https://github.com/KanekiCraynet/profile-company",
-  "featured": true,
+  "featured": false,
   "coverImageUrl": null,
   "coverColor": "emerald",
-  "sortOrder": 3,
+  "sortOrder": 9,
   "status": "published"
 }

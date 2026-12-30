@@ -6,16 +6,16 @@ const SKILL_CATEGORIES: SkillCategory[] = [
     "iconKey": "SiLaravel",
     "skills": [
       {
-        "name": "Laravel",
-        "iconKey": "SiLaravel"
-      },
-      {
         "name": "TypeScript",
         "iconKey": null
       },
       {
         "name": "Kotlin",
         "iconKey": null
+      },
+      {
+        "name": "Laravel",
+        "iconKey": "SiLaravel"
       },
       {
         "name": "PHP",
@@ -87,6 +87,10 @@ const SKILL_CATEGORIES: SkillCategory[] = [
       },
       {
         "name": "CI/CD",
+        "iconKey": null
+      },
+      {
+        "name": "Agentic QA",
         "iconKey": null
       },
       {
