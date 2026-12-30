@@ -40,6 +40,7 @@ const work=[
  ["Muse Agentic Orchestra","Open-source agent workflow","A public framework for routing work between AI agents, handing tasks over cleanly, and checking results before delivery.","https://github.com/KanekiCraynet/muse-agentic-orchestra"],
  ["KomikStream","Reading platform, paused","Manga, manhwa, and manhua reading platform with catalog, multi-mode reader, bookmarks, and reading history. React Router 7, TypeScript, Prisma. Currently paused.","https://github.com/KanekiCraynet/komikstream"],
  ["Open source","tinydroid, PapaParse, and honox","Contributions reviewed and merged upstream. Small changes, handled properly, in projects other people depend on.","https://github.com/KanekiCraynet"],
+ ["Zenzee Web Solutions","Licensed digital platform service","A licensed Indonesian digital platform and top-up service, registered as a micro-enterprise and operated directly by Dzakri Phalosa Nugroho.","/contact"],
  ["Company profile website","Laravel web application","Built as the sole developer during an internship, including content management, role-based access, media, and reporting views.","https://github.com/KanekiCraynet/profile-company"],
 ];
 export function WorkPage(){return <Shell eyebrow="Work" title="Selected work, without the noise." intro="A few things I have built or contributed to. Each one links to the code or project, so you can judge the work directly.">
